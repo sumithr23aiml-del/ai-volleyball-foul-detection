@@ -1,0 +1,9 @@
+# Custom Volleyball Dataset Config
+path: C:/Users/LENOVO/OneDrive/Desktop/projects/AI FOUL DETECTION FINAL # dataset root dir
+train: train/images
+val: valid_mini/images
+test: test/images
+
+# Classes
+nc: 7
+names: ['Defense-Move', 'attack', 'block', 'reception', 'service', 'setting', 'stand']
